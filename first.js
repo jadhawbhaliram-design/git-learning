@@ -6,3 +6,4 @@
          balance+= 20;
     }
     update();
+     console.log(balance);
