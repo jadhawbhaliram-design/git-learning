@@ -12,3 +12,5 @@
      console.log("latest changes");
      console.log("second  latest changes");
      console.log("bhali jadhaw");
+     console.log(" i have fixed fixbug");
+     console.log("Hare are thenew changes")''
